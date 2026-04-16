@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+joblib
+python-multipart
+pydantic
+streamlit
+requests
+beautifulsoup4
+trafilatura
+lxml_html_clean
